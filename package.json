@@ -1,0 +1,13 @@
+{
+  "name": "fashion-marketplace-platform",
+  "private": true,
+  "workspaces": [
+    "web-client",
+    "mobile-app",
+    "backend",
+    "admin-panel"
+  ],
+  "scripts": {
+    "start": "echo 'Monorepo root. Use package scripts in subfolders.'"
+  }
+}
